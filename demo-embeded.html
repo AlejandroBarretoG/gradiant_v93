@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gradiant Tool (Embeded Demo)</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <style> 
+        body { background-color: #fff; margin: 0; padding: 20px; font-family: sans-serif; } 
+        .mi-articulo { max-width: 800px; margin: auto; border: 1px solid #ddd; padding: 24px; }
+        h1 { color: #333; }
+        
+        .editable-box {
+            min-height: 100px;
+            background-color: #f0f0f0;
+            border: 2px dashed #ccc;
+            padding: 10px;
+            margin: 20px 0;
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+    <div class="mi-articulo">
+        <h1>Mi Artículo de Blog</h1>
+        <p>Aquí hay un párrafo de texto...</p>
+        
+        <div class="editable-box" id="articulo-box-1">
+            Este es un div (#articulo-box-1) que puedes editar.
+        </div>
+
+        <gradiant-tool mode="embeded"></gradiant-tool>
+        
+        <p>Más texto después de la herramienta...</p>
+
+        <div class="editable-box" id="articulo-box-2">
+            Este es otro div (#articulo-box-2).
+        </div>
+    </div>
+
+    <script src="script_manager.js"></script>
+    <script src="gradiant-tool.js"></script> 
+</body>
+</html>

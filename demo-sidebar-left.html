@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gradiant Tool (Sidebar Izquierda)</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <style> 
+        body { 
+            background-color: #fff; 
+            margin: 0; 
+            padding: 20px 20px 20px 480px; /* Deja espacio a la izquierda */ 
+            font-family: sans-serif; 
+        } 
+        h1, p { max-width: 800px; }
+        .editable-box {
+            min-height: 150px;
+            background-color: #fafafa;
+            border: 2px dashed #ddd;
+            padding: 10px;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+    <h1>Página con Sidebar (Izquierda)</h1>
+    <p>El contenido principal va aquí. La herramienta está fija a la izquierda.</p>
+
+    <div class="editable-box" id="sidebar-box-left">
+        Contenido principal (#sidebar-box-left)
+    </div>
+
+    <gradiant-tool mode="sidebar-left"></gradiant-tool>
+
+    <script src="script_manager.js"></script>
+    <script src="gradiant-tool.js"></script> 
+</body>
+</html>
